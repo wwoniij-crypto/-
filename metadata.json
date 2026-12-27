@@ -1,0 +1,6 @@
+{
+  "name": "장병응급케어",
+  "description": "군 장병을 위한 응급처치 가이드, 온열질환 예방 및 위험도 자가점검, 건강교육, 지식 확인 퀴즈 통합 모바일 건강관리 웹앱",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
